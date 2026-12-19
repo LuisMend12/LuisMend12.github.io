@@ -185,6 +185,20 @@
       <h2 class="section-title reveal"><span class="num">04</span>Projects</h2>
       <div class="grid-projects">
 
+        <a class="card reveal" href="https://github.com/LuisMend12/bayesian-edge-weighting-gcn" target="_blank" rel="noopener">
+          <div class="card-head">
+            <h3>Bayesian Edge Weighting for Robust GCNs</h3>
+            <span class="badge">Bayesian ML Final Project · 2026</span>
+          </div>
+          <p class="card-meta">Python · PyTorch Geometric · Gibbs sampling · Graph neural networks</p>
+          <ul>
+            <li>Gives every edge in a graph a hidden real/fake flag, models the cosine similarity of the two nodes' features as a two-component Gaussian mixture, and runs a Gibbs sampler to infer the probability that each edge is real.</li>
+            <li>Uses those probabilities as edge weights in a GCN, so suspicious edges count less without a hand-tuned cutoff.</li>
+            <li>The gain over a plain GCN grows with the number of fake edges, reaching +5.4 accuracy points on Cora (10/10 trials) and +4.7 on PubMed (5/5). Written up as a 4-page paper.</li>
+          </ul>
+          <p class="card-meta" style="margin: 14px 0 0;">View repo →</p>
+        </a>
+
         <a class="card reveal" href="https://github.com/LuisMend12/udemy_courses/tree/main/markov_chain_sim" target="_blank" rel="noopener">
           <div class="card-head">
             <h3>Markov Lab</h3>
