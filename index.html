@@ -199,6 +199,20 @@
           <p class="card-meta" style="margin: 14px 0 0;">View repo →</p>
         </a>
 
+        <a class="card reveal" href="https://github.com/LuisMend12/STEM-GNN" target="_blank" rel="noopener">
+          <div class="card-head">
+            <h3>Expert Collapse in Mixture-of-Experts GNNs</h3>
+            <span class="badge">Research Project · 2026</span>
+          </div>
+          <p class="card-meta">Python · PyTorch · PyG · Mixture of Experts · OOD generalization</p>
+          <ul>
+            <li>Studied routing stability in STEM-GNN (KDD 2026, tokenized mixture-of-experts GNN) under degree-shift distribution shift; built per-bucket routing diagnostics (expert usage, entropy, ID→OOD TV/KL routing shift) on top of the codebase.</li>
+            <li>Found a reproducible failure: the first-layer router collapses onto a single expert in 10/10 seeds on both Cora and PubMed, and a 2×2 ablation showed MoE's apparent accuracy gain mostly offsets an untrained vector-quantization bottleneck.</li>
+            <li>Ruled out two hypotheses with negative results (LLM-derived router features, k-means router initialization), then showed entropy regularization removes collapse (max expert usage 1.00 → 0.46) with no accuracy cost.</li>
+          </ul>
+          <p class="card-meta" style="margin: 14px 0 0;">View repo →</p>
+        </a>
+
         <a class="card reveal" href="https://github.com/maxhawksby/go2-fusion" target="_blank" rel="noopener">
           <div class="card-head">
             <h3>Oak: Autonomous Robot Dog</h3>
